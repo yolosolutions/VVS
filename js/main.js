@@ -1,0 +1,33 @@
+const rootPrefix = location.pathname.includes('/pages/') ? '../' : '';
+const navigation = [
+['Home','index.html'],['About Us','pages/about.html'],['Our Services','pages/services.html'],
+['Government Projects','pages/projects.html'],['Our Fleet','pages/fleet.html'],
+['Clients','pages/clients.html'],['Gallery','pages/gallery.html'],['Contact Us','pages/contact.html']
+];
+const currentFile = location.pathname.split('/').pop() || 'index.html';
+const header = document.getElementById('header');
+if(header){
+ header.innerHTML = `<div class="topbar"><div class="container topbar-inner"><span>Trusted infrastructure & logistics partner across Tamil Nadu</span><span><a href="tel:+91${VVS_CONTACT.phone}">+91 ${VVS_CONTACT.phone}</a> &nbsp; | &nbsp; <a href="mailto:${VVS_CONTACT.email}">${VVS_CONTACT.email}</a></span></div></div>
+ <header class="header"><div class="container nav-wrap"><a class="brand" href="${rootPrefix}index.html"><span class="brand-mark">VVS</span><span class="brand-text"><b>VVS ENTERPRISES</b><small>INFRASTRUCTURE • LOGISTICS • FLEET</small></span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav-links">${navigation.map(([name,path])=>`<a href="${rootPrefix+path}" class="${path.endsWith(currentFile)?'active':''} ${name==='Contact Us'?'nav-contact':''}">${name}${name==='Contact Us'?'<span>↗</span>':''}</a>`).join('')}</nav></div></header>`;
+}
+const footer=document.getElementById('footer');
+if(footer){
+ footer.innerHTML=`<footer class="footer"><div class="container footer-main"><a class="brand" href="${rootPrefix}index.html"><span class="brand-mark">VVS</span><span class="brand-text"><b style="color:#fff">VVS ENTERPRISES</b><small>INFRASTRUCTURE • LOGISTICS • FLEET</small></span></a><p>Powering infrastructure. Connecting businesses.<br>Delivering excellence across Tamil Nadu.</p><div class="footer-links"><a href="${rootPrefix}pages/about.html">About Us</a><a href="${rootPrefix}pages/services.html">Services</a><a href="${rootPrefix}pages/fleet.html">Fleet</a><a href="${rootPrefix}pages/projects.html">Projects</a><a href="${rootPrefix}pages/contact.html">Contact</a></div></div><div class="container footer-bottom"><span>© ${new Date().getFullYear()} VVS Enterprises. All rights reserved.</span><span>Tamil Nadu, India</span></div></footer>
+ <a class="whatsapp-float" href="https://wa.me/${VVS_CONTACT.whatsapp}?text=Hello%20VVS%20Enterprises%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" aria-label="WhatsApp">✆</a><button class="back-top" id="backTop" aria-label="Back to top">↑</button>`;
+}
+const menu=document.querySelector('.menu-toggle');
+if(menu)menu.addEventListener('click',()=>{const nav=document.querySelector('.nav-links');const open=nav.classList.toggle('open');menu.textContent=open?'×':'☰';menu.setAttribute('aria-expanded',String(open));});
+function serviceMarkup(s,i){return `<article class="service-card"><img src="${s.image}" alt="${s.name}"><div class="service-body"><small>${String(i+1).padStart(2,'0')} / ${s.category}</small><h3>${s.name}</h3><p>${s.desc}</p><a href="${rootPrefix}pages/contact.html?service=${encodeURIComponent(s.name)}">Enquire about this service ↗</a></div></article>`;}
+function fleetMarkup(v){return `<article class="fleet-card"><img src="${v.image}" alt="${v.name}"><div class="fleet-card-content"><small>${v.type}</small><h3>${v.name}</h3><strong>${v.quantity}</strong><p>${v.desc}</p><a href="${rootPrefix}pages/contact.html?service=${encodeURIComponent(v.name+' rental / deployment')}">Rental / Deployment Enquiry ↗</a></div></article>`;}
+const hs=document.getElementById('homeServices');if(hs)hs.innerHTML=VVS_SERVICES.slice(0,6).map(serviceMarkup).join('');
+const hf=document.getElementById('homeFleet');if(hf)hf.innerHTML=VVS_FLEET.slice(0,3).map(fleetMarkup).join('');
+const allServices=document.getElementById('allServices');if(allServices)allServices.innerHTML=VVS_SERVICES.map(serviceMarkup).join('');
+const allFleet=document.getElementById('allFleet');
+if(allFleet){allFleet.innerHTML=VVS_FLEET.map(fleetMarkup).join('');document.querySelectorAll('.filter-btn').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter-btn').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const f=btn.dataset.filter;allFleet.querySelectorAll('.fleet-card').forEach(card=>card.classList.toggle('hidden',f!=='all'&&card.dataset.category!==f));}));}
+// Correct fleet filter data attributes after cards render.
+if(allFleet){[...allFleet.children].forEach((card,i)=>card.dataset.category=VVS_FLEET[i].category);}
+const projects=document.getElementById('projectList');if(projects)projects.innerHTML=VVS_PROJECT_CAPABILITIES.map((x,i)=>`<div class="detail-item"><span style="color:var(--orange);margin-right:10px">${String(i+1).padStart(2,'0')}</span>${x}</div>`).join('');
+const queryService=new URLSearchParams(location.search).get('service');const serviceField=document.querySelector('[name="service"]');if(queryService&&serviceField){const match=[...serviceField.options].find(o=>o.value===queryService||o.text===queryService);serviceField.value=match?match.value:'Other';}
+const counters=document.querySelectorAll('[data-count]');if(counters.length){const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,target=+el.dataset.count,start=performance.now();function step(now){const p=Math.min((now-start)/1000,1);el.textContent=Math.floor(target*(1-Math.pow(1-p,3)))+'+';if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);obs.unobserve(el);}),{threshold:.5});counters.forEach(x=>obs.observe(x));}
+const revealObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');revealObserver.unobserve(e.target);}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(x=>revealObserver.observe(x));
+window.addEventListener('scroll',()=>{const b=document.getElementById('backTop');if(b)b.classList.toggle('show',window.scrollY>450);},{passive:true});document.getElementById('backTop')?.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));

@@ -1,0 +1,17 @@
+# VVS Enterprises - robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://vvs.yolosolutions01-6a6.workers.dev/sitemap.xml
+
+# Host preference
+Host: https://vvs.yolosolutions01-6a6.workers.dev
+
+# Crawl-delay (optional, for polite crawling)
+Crawl-delay: 10
+
+# Disallow admin/private paths (none in this static site)
+# Disallow: /css/
+# Disallow: /js/
+# Disallow: /images/

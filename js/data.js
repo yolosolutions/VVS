@@ -16,13 +16,14 @@ window.VVS_SERVICES = [
 ];
 
 window.VVS_FLEET = [
-{name:"Tata Ace Vehicles",quantity:"300+",category:"transport",type:"LIGHT COMMERCIAL VEHICLES",desc:"Light commercial vehicle capacity for city distribution, business logistics and last-mile delivery.",image:"images/tata-ace-construction.jpg"},
-{name:"Tipper Trucks",quantity:"100+",category:"transport",type:"TIPPER & BULK TRANSPORT",desc:"Tipper truck deployment for construction materials, debris, earth and project transportation.",image:"images/tata-tipper-site.jpg"},
-{name:"JCB Machines",quantity:"50+",category:"earthmoving",type:"EARTHMOVING EQUIPMENT",desc:"JCB machinery support for excavation, trenching, loading, clearing and site preparation.",image:"images/jcb-backhoe-work.jpg"},
-{name:"10-Wheel Trucks",quantity:"150+",category:"transport",type:"HEAVY TRANSPORT",desc:"Heavy-duty transportation capacity for bulk materials and large project requirements.",image:"images/vvs-convoy-sunset.jpg"},
-{name:"Excavators",quantity:"53+",category:"earthmoving",type:"EXCAVATION MACHINERY",desc:"Excavators for earthmoving, digging, site preparation, loading and infrastructure work.",image:"images/yellow-excavator-earth.jpg"},
-{name:"Road Rollers",quantity:"Available",category:"roadwork",type:"ROAD CONSTRUCTION",desc:"Road roller support for roadwork, compaction and infrastructure-related site operations.",image:"images/jcb-road-roller.jpg"},
-{name:"Bulldozers",quantity:"Available",category:"roadwork",type:"LAND PREPARATION",desc:"Bulldozer support for land clearing, grading and site preparation requirements.",image:"images/bulldozer-earthmoving.jpg"}
+{name:"Tata Ace Vehicles",quantity:"300+",category:"transport",spec:"Light Commercial",slug:"tata-ace",type:"LIGHT COMMERCIAL VEHICLES",desc:"Light commercial vehicle capacity for city distribution, business logistics and last-mile delivery.",image:"images/tata-ace-construction.jpg"},
+{name:"Tipper Trucks",quantity:"100+",category:"transport",spec:"Heavy Haulage",slug:"tipper-trucks",type:"TIPPER & BULK TRANSPORT",desc:"Tipper truck deployment for construction materials, debris, earth and project transportation.",image:"images/tata-tipper-site.jpg"},
+{name:"JCB Machines",quantity:"50+",category:"earthmoving",spec:"Earthmoving",slug:"jcb-machines",type:"EARTHMOVING EQUIPMENT",desc:"JCB machinery support for excavation, trenching, loading, clearing and site preparation.",image:"images/jcb-backhoe-work.jpg"},
+{name:"10-Wheel Trucks",quantity:"150+",category:"transport",spec:"Heavy Haulage",slug:"10-wheel-trucks",type:"HEAVY TRANSPORT",desc:"Heavy-duty transportation capacity for bulk materials and large project requirements.",image:"images/vvs-convoy-sunset.jpg"},
+{name:"Excavators",quantity:"53+",category:"earthmoving",spec:"Earthmoving",slug:"excavators",type:"EXCAVATION MACHINERY",desc:"Excavators for earthmoving, digging, site preparation, loading and infrastructure work.",image:"images/yellow-excavator-earth.jpg"},
+{name:"Road Rollers",quantity:"Available",category:"roadwork",spec:"Road Compaction",slug:"road-rollers",type:"ROAD CONSTRUCTION",desc:"Road roller support for roadwork, compaction and infrastructure-related site operations.",image:"images/jcb-road-roller.jpg"},
+{name:"Bulldozers",quantity:"Available",category:"roadwork",spec:"Land Grading",slug:"bulldozers",type:"LAND PREPARATION",desc:"Bulldozer support for land clearing, grading and site preparation requirements.",image:"images/bulldozer-earthmoving.jpg"},
+{name:"Commercial Delivery Fleet",quantity:"Available",category:"transport",spec:"Light Commercial",slug:"commercial-delivery",type:"LAST-MILE LOGISTICS",desc:"Branded light commercial delivery vans and crews for e-commerce, grocery and city distribution.",image:"images/delivery-fleet-action.jpg"}
 ];
 
 window.VVS_PROJECT_CAPABILITIES = [

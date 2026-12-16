@@ -17,8 +17,9 @@ if(footer){
 }
 const menu=document.querySelector('.menu-toggle');
 if(menu)menu.addEventListener('click',()=>{const nav=document.querySelector('.nav-links');const open=nav.classList.toggle('open');menu.textContent=open?'×':'☰';menu.setAttribute('aria-expanded',String(open));});
-function serviceMarkup(s,i){return `<article class="service-card"><img src="${s.image}" alt="${s.name}"><div class="service-body"><small>${String(i+1).padStart(2,'0')} / ${s.category}</small><h3>${s.name}</h3><p>${s.desc}</p><a href="${rootPrefix}pages/contact.html?service=${encodeURIComponent(s.name)}">Enquire about this service ↗</a></div></article>`;}
-function fleetMarkup(v){return `<article class="fleet-card"><img src="${v.image}" alt="${v.name}"><div class="fleet-card-content"><small>${v.type}</small><h3>${v.name}</h3><strong>${v.quantity}</strong><p>${v.desc}</p><a href="${rootPrefix}pages/contact.html?service=${encodeURIComponent(v.name+' rental / deployment')}">Rental / Deployment Enquiry ↗</a></div></article>`;}
+const resolveImg = src => src.startsWith('http') ? src : rootPrefix + src;
+function serviceMarkup(s,i){return `<article class="service-card"><img src="${resolveImg(s.image)}" alt="${s.name}"><div class="service-body"><small>${String(i+1).padStart(2,'0')} / ${s.category}</small><h3>${s.name}</h3><p>${s.desc}</p><a href="${rootPrefix}pages/contact.html?service=${encodeURIComponent(s.name)}">Enquire about this service ↗</a></div></article>`;}
+function fleetMarkup(v){return `<article class="fleet-card"><img src="${resolveImg(v.image)}" alt="${v.name}"><div class="fleet-card-content"><small>${v.type}</small><h3>${v.name}</h3><strong>${v.quantity}</strong><p>${v.desc}</p><a href="${rootPrefix}pages/contact.html?service=${encodeURIComponent(v.name+' rental / deployment')}">Rental / Deployment Enquiry ↗</a></div></article>`;}
 const hs=document.getElementById('homeServices');if(hs)hs.innerHTML=VVS_SERVICES.slice(0,6).map(serviceMarkup).join('');
 const hf=document.getElementById('homeFleet');if(hf)hf.innerHTML=VVS_FLEET.slice(0,3).map(fleetMarkup).join('');
 const allServices=document.getElementById('allServices');if(allServices)allServices.innerHTML=VVS_SERVICES.map(serviceMarkup).join('');

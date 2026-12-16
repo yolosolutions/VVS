@@ -7,10 +7,10 @@ window.VVS_SERVICES = [
 {name:"Earthmoving Equipment Rental",category:"EQUIPMENT",desc:"JCBs and excavators for excavation, loading, land clearing, site preparation and levelling.",image:"images/jcb-backhoe-work.jpg"},
 {name:"Construction Material Supply",category:"MATERIALS",desc:"Material supply coordination and transportation support for construction and infrastructure sites.",image:"images/active-jcb-site.jpg"},
 {name:"Waste Collection & Management",category:"WASTE MANAGEMENT",desc:"Waste collection, solid waste transportation, debris removal and disposal support.",image:"images/waste-collection-crew.jpg"},
-{name:"Commercial Vehicle Rental",category:"FLEET RENTAL",desc:"Commercial vehicles for business operations, scheduled deployment and project-based requirements.",image:"images/delivery-fleet-action.jpg"},
+{name:"Commercial Vehicle Rental",category:"FLEET RENTAL",desc:"Commercial vehicles for business operations, scheduled deployment and project-based requirements.",image:"images/tata-ace-construction.jpg"},
 {name:"Last-Mile Delivery Services",category:"LOGISTICS",desc:"Flexible light commercial vehicle support for distribution and last-mile delivery operations.",image:"images/delivery-fleet-action.jpg"},
-{name:"Excavation & Site Preparation",category:"SITE WORKS",desc:"Earth excavation, land clearing, site preparation, levelling and loading operations.",image:"images/active-jcb-site.jpg"},
-{name:"Sand Transportation",category:"MATERIAL TRANSPORT",desc:"Transportation support for sand and other approved construction materials.",image:"images/bharatbenz-dump-truck.jpg"},
+{name:"Excavation & Site Preparation",category:"SITE WORKS",desc:"Earth excavation, land clearing, site preparation, levelling and loading operations.",image:"images/bulldozer-earthmoving.jpg"},
+{name:"Sand Transportation",category:"MATERIAL TRANSPORT",desc:"Transportation support for sand and other approved construction materials.",image:"images/tata-tipper-site.jpg"},
 {name:"Infrastructure Development Support",category:"INFRASTRUCTURE",desc:"Fleet, equipment and transportation support for roadwork and infrastructure development.",image:"images/roadworks-viaduct.jpg"},
 {name:"Heavy Vehicle Rental",category:"HEAVY TRANSPORT",desc:"Heavy vehicle deployment for bulk movement, municipal support and construction projects.",image:"images/bharatbenz-dump-truck.jpg"}
 ];

@@ -1,0 +1,6 @@
+Client logos (trademarks of their respective owners), downloaded 23 Dec 2026:
+zomato.svg      https://commons.wikimedia.org/wiki/File:Zomato_Logo.svg
+bigbasket.svg   https://en.wikipedia.org/wiki/File:BigBasket_Logo.svg
+amazon.svg      https://commons.wikimedia.org/wiki/File:Amazon_logo.svg
+blinkit.svg     https://commons.wikimedia.org/wiki/File:Blinkit-yellow-rounded.svg
+gcc-emblem.png  https://commons.wikimedia.org/wiki/File:Chennai_Corporation_Emblem.png

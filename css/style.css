@@ -34,3 +34,141 @@
 @media(max-width:1000px){.nav-links{gap:11px;font-size:11px}.intro-grid,.gov-grid,.why-grid{gap:45px}.container{width:min(100% - 36px,1180px)}}
 @media(max-width:780px){.topbar-inner>span:first-child{display:none}.topbar-inner{justify-content:center}.header{height:70px}.nav-wrap{height:70px}.menu-toggle{display:inline-flex}.nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;padding:15px 25px 22px;box-shadow:0 15px 25px #0002;flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{min-height:44px;display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid #edf0f3}.nav-links .nav-contact{margin-top:10px;padding:13px}.hero-home{min-height:580px}.hero-inner{min-height:530px}.hero-stamp{display:none}.metrics-grid{grid-template-columns:repeat(3,1fr);row-gap:20px}.metric:nth-child(3){border:0}.metric:nth-child(4){padding-left:0}.intro-grid,.gov-grid,.why-grid,.content-grid,.contact-grid{grid-template-columns:1fr;gap:40px}.intro-visual{max-width:600px}.section{padding:70px 0}.section-head{align-items:flex-start;flex-direction:column;gap:18px}.service-grid,.fleet-grid,.fleet-detail-grid{grid-template-columns:repeat(2,1fr)}.client-row,.client-cards{grid-template-columns:repeat(3,1fr)}.client-word:nth-child(3){border-right:0}.client-word:nth-child(n+4){border-top:1px solid #ffffff32}.gallery-mosaic{grid-template-rows:145px 145px}.service-detail-grid{grid-template-columns:1fr}.contact-cta-inner{align-items:flex-start;flex-direction:column}.footer-main{flex-wrap:wrap}.footer-main>p{width:100%;order:3}}
 @media(max-width:540px){main{padding-bottom:76px}.container{width:calc(100% - 32px)}.brand-mark{width:42px;height:39px}.brand-text b{font-size:13px}.brand-text small{font-size:10px}.hero-inner{min-height:520px}.hero-copy{padding:56px 0}.hero h1{font-size:36px}.hero-lead{font-size:15px}.hero-buttons{flex-direction:column;align-items:flex-start}.hero-bottom-inner{height:auto;min-height:43px;gap:8px;flex-wrap:wrap;padding:10px 0;font-size:11px}.metrics-grid{grid-template-columns:repeat(2,1fr)}.metric{padding:0 10px}.metric:nth-child(2n){border:0}.metric:nth-child(3){padding-left:0}.metric strong{font-size:28px}.intro-visual>img{height:330px}.intro-label{left:-8px;bottom:45px;padding:11px 14px}.intro-label b{font-size:30px}.intro-visual:after{border-width:5px}.intro-copy h2,.section-head h2,.gov-copy h2,.why-grid h2,.contact-cta h2{font-size:34px}.service-grid,.fleet-grid,.fleet-detail-grid{grid-template-columns:1fr}.service-card img{height:190px}.fleet-card{height:280px}.fleet-action{align-items:flex-start;flex-direction:column}.client-row,.client-cards{grid-template-columns:repeat(2,1fr)}.client-word{min-height:85px;font-size:18px}.client-word:nth-child(3){border-right:1px solid #ffffff32}.client-word:nth-child(2n){border-right:0}.client-word:nth-child(n+3){border-top:1px solid #ffffff32}.gallery-mosaic{grid-template-columns:1fr 1fr;grid-template-rows:140px 120px 120px}.gallery-mosaic img:first-child{grid-row:span 2}.gallery-mosaic img:last-child{grid-column:span 1}.why-list{gap:0 14px}.why-list b{font-size:11px}.why-list span{font-size:9px}.form-row{grid-template-columns:1fr;gap:0}.contact-form{padding:22px 18px}.content-section{padding:55px 0}.content-section h2{font-size:30px}.detail-list,.feature-grid{grid-template-columns:1fr}.service-detail{grid-template-columns:115px 1fr}.service-detail img{min-height:175px}.filter-bar{align-items:flex-start;flex-direction:column}.client-card{min-height:100px;font-size:16px}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-item img{height:160px}.footer-main{align-items:flex-start;flex-direction:column}.footer-links{gap:13px}.footer-bottom{flex-direction:column;gap:6px}}
+
+
+/* ══ YOLO Solutions · digital solutions division of VVS Enterprises ══
+   YOLO brand: navy #00112B / #0A1630, amber #FFBD59, blue #5B9BFF, Plus Jakarta Sans + Instrument Serif italic */
+:root{--yolo-navy:#00112B;--yolo-navy2:#0A1630;--yolo-amber:#FFBD59;--yolo-blue:#5B9BFF}
+
+/* top strip */
+.topbar .topbar-yolo{display:inline-flex;align-items:center;gap:10px;min-height:36px;padding:0 12px;color:#e2e8f0;white-space:nowrap;background:linear-gradient(90deg,rgba(255,189,89,.12),rgba(91,155,255,.12));border-left:2px solid var(--yolo-amber);border-right:2px solid var(--yolo-blue)}
+.topbar-yolo img{height:20px;width:auto;display:block}
+.ty-role{color:#fff;font-weight:600}
+.ty-arrow{color:var(--yolo-amber);font-weight:700;transition:transform .25s cubic-bezier(0.22,1,0.36,1)}
+.topbar .topbar-yolo:hover .ty-role,.topbar .topbar-yolo:focus-visible .ty-role{color:var(--yolo-amber)}
+.topbar-yolo:hover .ty-arrow,.topbar-yolo:focus-visible .ty-arrow{transform:translate(2px,-2px)}
+.topbar-yolo:focus-visible{outline:2px solid var(--yolo-amber);outline-offset:2px}
+
+/* menu bar */
+.nav-links .nav-yolo{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:4px 9px 4px 6px;border:1px solid rgba(0,17,43,.16);background:linear-gradient(135deg,#fff8eb,#eef4ff);color:var(--yolo-navy);transition:border-color .25s cubic-bezier(0.22,1,0.36,1),transform .25s cubic-bezier(0.22,1,0.36,1)}
+.nav-yolo img{height:24px;width:auto;display:block}
+.ny-tag{font:800 8.5px/1.15 'Plus Jakarta Sans',Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#004AAD}
+.nav-links .nav-yolo:hover,.nav-links .nav-yolo:focus-visible{border-color:var(--yolo-amber);color:var(--yolo-navy);transform:translateY(-1px)}
+
+/* footer */
+.footer-partner-row{display:flex;justify-content:center;padding-top:22px}
+.footer-partner{display:inline-flex;align-items:center;gap:16px;min-height:60px;padding:10px 20px 10px 14px;background:var(--yolo-navy);border:1px solid rgba(91,155,255,.35);box-shadow:inset 3px 0 0 var(--yolo-amber);color:#fff;transition:transform .3s cubic-bezier(0.22,1,0.36,1),border-color .3s cubic-bezier(0.22,1,0.36,1)}
+.footer-partner img{height:34px;width:auto;display:block;flex-shrink:0}
+.fp-text{display:flex;flex-direction:column;line-height:1.3}
+.fp-text small{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#cbd5e1}
+.fp-text b{font:800 15px 'Plus Jakarta Sans',Manrope,sans-serif;color:#fff}
+.fp-text em{font:italic 400 16px 'Instrument Serif',Georgia,serif;color:var(--yolo-amber);letter-spacing:.01em}
+.fp-arrow{margin-left:2px;color:var(--yolo-blue);font-weight:700;font-size:18px;transition:transform .3s cubic-bezier(0.22,1,0.36,1)}
+.footer-partner:hover,.footer-partner:focus-visible{border-color:var(--yolo-amber);transform:translateY(-2px)}
+.footer-partner:hover .fp-arrow,.footer-partner:focus-visible .fp-arrow{transform:translate(2px,-2px)}
+.footer-partner:focus-visible{outline:2px solid var(--yolo-amber);outline-offset:3px}
+
+/* banner below the homepage hero */
+.yolo-band{position:relative;overflow:hidden;background:radial-gradient(60% 140% at 0% 50%,rgba(255,189,89,.16),transparent 60%),radial-gradient(55% 140% at 100% 50%,rgba(91,155,255,.2),transparent 60%),var(--yolo-navy);color:#fff;border-top:3px solid transparent;border-image:linear-gradient(90deg,var(--yolo-amber),var(--yolo-blue)) 1}
+.yolo-band-inner{display:flex;align-items:center;gap:28px;min-height:112px;padding:18px 0}
+.yb-logo{flex-shrink:0;display:block}
+.yb-logo img{height:60px;width:auto;display:block}
+.yb-copy{flex:1;min-width:0}
+.yb-kicker{display:block;font:700 11px 'Plus Jakarta Sans',Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--yolo-blue);margin-bottom:4px}
+.yb-line{margin:0;font:800 clamp(18px,2vw,24px)/1.25 'Plus Jakarta Sans',Manrope,sans-serif;letter-spacing:-.02em;color:#fff}
+.yb-line em{font:italic 400 1.2em 'Instrument Serif',Georgia,serif;color:var(--yolo-amber);letter-spacing:0}
+.yb-chips{display:flex;gap:8px;list-style:none;margin:0;padding:0;flex-shrink:0}
+.yb-chips li{padding:6px 12px;border:1px solid rgba(255,255,255,.18);border-radius:9999px;font-size:12px;font-weight:600;color:#e2e8f0;white-space:nowrap}
+.yb-cta{flex-shrink:0;display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;border-radius:9999px;background:var(--yolo-amber);color:var(--yolo-navy);font:800 14px 'Plus Jakarta Sans',Manrope,sans-serif;transition:transform .3s cubic-bezier(0.22,1,0.36,1),background-color .3s cubic-bezier(0.22,1,0.36,1)}
+.yb-cta span{transition:transform .3s cubic-bezier(0.22,1,0.36,1)}
+.yb-cta:hover,.yb-cta:focus-visible{background:#FFD07A;transform:translateY(-2px)}
+.yb-cta:hover span{transform:translateX(3px)}
+.yb-cta:focus-visible,.yb-logo:focus-visible{outline:2px solid var(--yolo-amber);outline-offset:3px}
+
+/* narrower desktops: keep VVS menu on one line, drop the chips */
+@media(max-width:1180px){.yb-chips{display:none}}
+@media(max-width:1180px) and (min-width:781px){.topbar .ty-role{display:none}.ny-tag{display:none}.nav-links .nav-yolo{padding:4px 6px}}
+@media(min-width:781px){.nav-yolo img{height:22px}}
+
+@media(max-width:780px){
+ .topbar-inner{flex-wrap:wrap;column-gap:14px;row-gap:0;padding:0}
+ .topbar .topbar-yolo{order:-1;width:100%;justify-content:center;border-left:0;border-right:0;border-bottom:1px solid #ffffff14}
+ .nav-links .nav-yolo{margin-top:10px;padding:10px 14px;justify-content:flex-start;gap:12px;border-bottom:1px solid rgba(0,17,43,.16)}
+ .nav-yolo img{height:30px}
+ .ny-tag{font-size:10px}
+ .yolo-band-inner{flex-wrap:wrap;gap:14px 18px;padding:22px 0}
+ .yb-logo img{height:48px}
+ .yb-copy{flex-basis:calc(100% - 160px)}
+ .yb-cta{width:100%;justify-content:center}
+}
+@media(max-width:540px){
+ .footer-partner-row{justify-content:flex-start;padding-top:18px}
+ .footer-partner{max-width:calc(100% - 72px);flex-wrap:wrap;gap:8px 12px}
+ .yb-copy{flex-basis:100%}
+ .topbar .ty-role{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.topbar-yolo .ty-arrow,.footer-partner,.fp-arrow,.yb-cta,.yb-cta span,.nav-links .nav-yolo{transition:none}.yb-cta:hover,.footer-partner:hover,.nav-links .nav-yolo:hover{transform:none}}
+
+/* ── v2: banner as a separate tab card (not merged with the hero) ── */
+.yolo-band{background:var(--pale);border:0;border-image:none;padding:34px 0 26px;overflow:visible}
+.yolo-tab-wrap{position:relative}
+.yolo-tab-label{position:absolute;left:24px;top:-15px;z-index:1;display:inline-flex;align-items:center;gap:8px;height:30px;padding:0 14px;border-radius:9px 9px 0 0;background:var(--yolo-amber);color:var(--yolo-navy);font:800 11px 'Plus Jakarta Sans',Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.yolo-tab-label:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--yolo-navy)}
+.yolo-band .yolo-band-inner{position:relative;overflow:hidden;min-height:104px;padding:20px 28px;border-radius:16px;background:radial-gradient(55% 160% at 0% 50%,rgba(255,189,89,.16),transparent 60%),radial-gradient(50% 160% at 100% 50%,rgba(91,155,255,.22),transparent 60%),var(--yolo-navy);border-top:3px solid var(--yolo-amber);box-shadow:0 14px 34px rgba(0,17,43,.18)}
+@media(max-width:780px){.yolo-band{padding:30px 0 20px}.yolo-band .yolo-band-inner{padding:22px 20px;border-radius:14px}.yolo-tab-label{left:18px}}
+
+/* ── v2: footer credit sits in the copyright row, right-aligned ── */
+.footer-bottom{align-items:center}
+.footer-bottom .footer-partner{gap:12px;min-height:0;padding:6px 14px 6px 10px;background:rgba(0,17,43,.6);border:1px solid rgba(91,155,255,.28);box-shadow:inset 3px 0 0 var(--yolo-amber)}
+.footer-bottom .footer-partner img{height:26px}
+.footer-bottom .fp-text small{font-size:10px}
+.footer-bottom .fp-text b{font-size:13px}
+.footer-bottom .fp-text em{font-size:14px}
+.footer-bottom .fp-arrow{font-size:15px}
+/* keep it clear of the floating WhatsApp / back-to-top buttons when the side margin is small */
+@media(max-width:1340px) and (min-width:541px){.footer-bottom{padding-right:76px}}
+@media(max-width:540px){.footer-bottom{align-items:flex-start}.footer-bottom .footer-partner{margin-top:8px;max-width:calc(100% - 72px);flex-wrap:wrap;gap:6px 10px}}
+.yolo-band .yb-line{font-size:clamp(17px,1.7vw,22px)}
+.yolo-band .yolo-band-inner{gap:24px}
+@media(max-width:1180px) and (min-width:781px){.yolo-band .yb-line{font-size:18px}}
+@media(max-width:540px){.footer-bottom .footer-partner{flex-wrap:nowrap;align-items:center}.footer-bottom .fp-arrow{display:none}.footer-bottom .fp-text em{display:block}}
+
+/* ── phone numbers: primary +91 98405 82687, alternate +91 93428 28274 ── */
+.cta-actions .cta-phone-2{margin-top:-10px;font-size:15px;font-weight:600;color:#cbd5e1}
+.cta-phone-2 small{font:700 10px 'DM Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-light);margin-right:6px}
+@media(max-width:780px){.tb-phone2{display:none}}
+
+/* ── menu alignment: clear space after the VVS brand, compact YOLO logo badge ── */
+@media(min-width:781px){
+ .nav-wrap{gap:32px}
+ .brand{flex-shrink:0}
+ .nav-links{flex:1;justify-content:flex-end}
+ .nav-links .nav-yolo{padding:5px 10px;gap:0}
+ .nav-links .nav-yolo .ny-tag{display:none}
+ .nav-yolo img{height:24px}
+}
+/* 781–1180px: one clean line. YOLO stays visible in the top strip */
+@media(max-width:1180px) and (min-width:781px){
+ .nav-wrap{gap:20px}
+ .nav-links{gap:12px}
+ .nav-links a{white-space:nowrap}
+ .nav-links .nav-yolo{display:none}
+}
+@media(max-width:1100px) and (min-width:781px){
+ .brand-text small{display:none}
+ .nav-links{gap:10px;font-size:11px}
+ .nav-links .nav-contact{padding:10px 12px}
+}
+@media(max-width:900px) and (min-width:781px){.nav-links a{white-space:normal}}
+
+/* ── client logos (original brand colours on white tiles) ── */
+.client-has-logo{padding:14px}
+.client-logo-tile{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;height:100%;min-height:76px;padding:12px 18px;background:#fff;border-radius:6px}
+.client-logo-tile img{display:block;max-width:100%;max-height:34px;width:auto;height:auto;object-fit:contain}
+.client-word .client-logo-tile img[src*="blinkit"],.client-card .client-logo-tile img[src*="blinkit"]{max-height:52px}
+.client-word .client-logo-tile img[src*="zomato"],.client-card .client-logo-tile img[src*="zomato"]{max-height:28px}
+.client-logo-gcc img{max-height:52px}
+.client-logo-gcc span{font:800 11px/1.25 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#081a2b;text-align:left}
+.client-card.client-has-logo{background:#fff;padding:10px}
+.client-card .client-logo-tile{border-radius:0}
+@media(max-width:540px){.client-logo-tile{min-height:64px;padding:10px 12px}.client-logo-tile img{max-height:28px}.client-logo-gcc img{max-height:44px}.client-logo-gcc span{font-size:10px}}

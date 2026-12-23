@@ -21,7 +21,7 @@ Each image should include:
 - VVS Enterprises logo/branding
 - Page-specific imagery (fleet, machinery, construction sites, etc.)
 - Company name and tagline
-- Contact number: +91 93428 28274
+- Contact number: +91 98405 82687 (primary), +91 93428 28274 (alternate)
 
 ## Quick Generation
 You can create these using:

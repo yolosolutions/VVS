@@ -14,7 +14,7 @@ web
 
 ## Product Purpose
 
-Present VVS Enterprises (`vvsent.in`, 30+ years of industry experience) as an integrated Tamil Nadu partner for government contracting, heavy earthmoving, roadworks, municipal fleet operations, commercial logistics, and packers & movers—converting visitors into direct deployment enquiries (`+91 93428 28274`, `info.vvs.est@gmail.com`).
+Present VVS Enterprises (`vvsent.in`, 30+ years of industry experience) as an integrated Tamil Nadu partner for government contracting, heavy earthmoving, roadworks, municipal fleet operations, commercial logistics, and packers & movers—converting visitors into direct deployment enquiries (`+91 98405 82687` primary, `+91 93428 28274` alternate, `info.vvs.est@gmail.com`).
 
 ## Positioning
 

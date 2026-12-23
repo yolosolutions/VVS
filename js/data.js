@@ -30,4 +30,4 @@ window.VVS_PROJECT_CAPABILITIES = [
 "Government waste collection and transportation","Solid waste management","Construction and demolition waste removal","Road cleaning and maintenance support","Sand and construction material supply","Earth excavation and land clearing","Site preparation and levelling","Debris removal and disposal","Government infrastructure transportation","Road construction equipment support","Water and material transportation","Heavy vehicle and machinery deployment","Municipal corporation project support","Loading and unloading services"
 ];
 
-window.VVS_CONTACT = {phone:"9342828274",email:"info.vvs.est@gmail.com",whatsapp:"919342828274"};
+window.VVS_CONTACT = {phone:"9840582687",phoneDisplay:"98405 82687",phone2:"9342828274",phone2Display:"93428 28274",email:"info.vvs.est@gmail.com",whatsapp:"919840582687"};

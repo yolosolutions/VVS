@@ -28,7 +28,8 @@ js/gallery.js          Gallery image preview
 js/home.js             Reserved for homepage-only additions
 
 COMPANY CONTACT ALREADY ADDED
-Phone / WhatsApp: +91 93428 28274
+Phone / WhatsApp: +91 98405 82687 (primary)
+Alternate phone: +91 93428 28274
 Email: info.vvs.est@gmail.com
 Office address not shown because it has not been provided.
 

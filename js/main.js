@@ -35,14 +35,14 @@ if(queryService&&serviceField){
  const slugMap={
   'tata-ace':'Commercial Vehicle Rental',
   'commercial-delivery':'Last-Mile Delivery Services',
-  'tipper-trucks':'Heavy Vehicle Rental',
-  '10-wheel-trucks':'Heavy Vehicle Rental',
+  'tipper-trucks':'Commercial Vehicle Rental',
+  '10-wheel-trucks':'Commercial Vehicle Rental',
   'jcb-machines':'Earthmoving Equipment Rental',
   'excavators':'Earthmoving Equipment Rental',
-  'road-rollers':'Infrastructure Development Support',
+  'road-rollers':'Earthmoving Equipment Rental',
   'bulldozers':'Excavation & Site Preparation',
   'earthmoving':'Earthmoving Equipment Rental',
-  'roadworks':'Infrastructure Development Support',
+  'roadworks':'Greater Chennai Corporation Support',
   'municipal':'Greater Chennai Corporation Support',
   'logistics':'Last-Mile Delivery Services',
   'movers':'Packers & Movers'

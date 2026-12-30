@@ -14,7 +14,7 @@ HOW TO OPEN
 PROJECT FILES
 index.html             Premium homepage
 pages/about.html       Detailed company profile
-pages/services.html    All 12 service categories
+pages/services.html    All 11 service categories
 pages/projects.html    Government / GCC project capabilities
 pages/fleet.html       Fleet listings and category filters
 pages/clients.html     Client experience section

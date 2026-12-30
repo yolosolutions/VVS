@@ -40,7 +40,7 @@ One experienced Tamil Nadu partner combining 30+ years of operational history wi
 
 - **24 verified local assets in `images/`:**
   - Brand logo: `images/logo.png`
-  - 15 operational `.jpg` photos: `active-jcb-site.jpg`, `bharatbenz-dump-truck.jpg`, `bulldozer-earthmoving.jpg`, `delivery-fleet-action.jpg`, `gcc-road-resurfacing.jpg`, `jcb-backhoe-work.jpg`, `jcb-road-roller.jpg`, `municipal-fleet-sunrise.jpg`, `packers-movers-loading.jpg`, `roadworks-viaduct.jpg`, `tata-ace-construction.jpg`, `tata-tipper-site.jpg`, `vvs-convoy-sunset.jpg`, `waste-collection-crew.jpg`, `yellow-excavator-earth.jpg`
+  - 15 operational `.jpg` photos: `active-jcb-site.jpg`, `bharatbenz-dump-truck.jpg`, `bulldozer-earthmoving.jpg`, `delivery-fleet-action.jpg`, `gcc-road-resurfacing.jpg`, `jcb-backhoe-work.jpg`, `jcb-road-roller.jpg`, `municipal-fleet-sunrise.jpg`, `packers-movers-loading.jpg`, `roadworks-viaduct.jpg`, `tata-ace-construction.jpg`, `tata-tipper-site.jpg`, `vvs-convoy-sunset.jpg`, `waste-collection-tipper-jcb.jpg`, `yellow-excavator-earth.jpg`
   - 8 Open Graph social preview `.jpg` images (1200×630): `og-home.jpg`, `og-about.jpg`, `og-services.jpg`, `og-projects.jpg`, `og-fleet.jpg`, `og-clients.jpg`, `og-gallery.jpg`, `og-contact.jpg`
 
 ## Product Principles
